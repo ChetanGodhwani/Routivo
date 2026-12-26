@@ -1,0 +1,1 @@
+export const BASE_URL = ""; // empty: the Vite proxy sends /api to Spring Boot
